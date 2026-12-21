@@ -1,18 +1,17 @@
 # Respiratory Abnormality Classification System
 
-A comprehensive biomedical signal processing pipeline for analyzing respiratory patterns and classifying abnormalities using multi-modal physiological signals.
+An academic machine learning project exploring respiratory patterns using PPG, ECG and respiratory signals from 53 subjects in the BIDMC dataset.
+
+> **Research status:** Exploratory results; validation review in progress. The target is respiratory rate above the dataset median, not a clinically diagnosed abnormality. Target-related features and feature selection may introduce leakage. The reported scores should not be interpreted as clinical performance or independently validated diagnostic accuracy.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)]()
-[![Status](https://img.shields.io/badge/Status-Complete-success)]()
-[![LOSO Accuracy](https://img.shields.io/badge/LOSO_Accuracy-88.7%25-brightgreen)]()
 [![Academic Requirements](https://img.shields.io/badge/Requirements-18%2F18-brightgreen)]()
-[![ROC AUC](https://img.shields.io/badge/ROC_AUC-0.962-brightgreen)]()
 
 ---
 
 ## 🎯 Project Overview
 
-This project implements a complete biomedical signal processing workflow from raw physiological signal acquisition to clinical risk assessment. The system analyzes respiratory patterns to identify abnormalities that may indicate compromised respiratory function.
+This project implements an academic physiological signal processing workflow from raw data through feature extraction, classifier comparisons and evaluation. It is not a diagnostic system.
 
 ### Classification Categories
 - **Normal**: Stable respiratory patterns (RR ≤ population median)
@@ -54,7 +53,9 @@ python predict.py --patient bidmc15
 
 ---
 
-## 📊 Performance Results
+## 📊 Exploratory performance results
+
+The original result tables are retained for transparency. The scores have not been revalidated under a corrected leakage-controlled protocol.
 
 ### LOSO Cross-Validation (Primary - Subject-Independent)
 
