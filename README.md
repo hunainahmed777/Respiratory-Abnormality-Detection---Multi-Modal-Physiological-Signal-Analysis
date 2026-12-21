@@ -33,8 +33,10 @@ This project implements a biomedical signal processing workflow from raw physiol
 
 ### Installation
 
+The executable pipeline and supporting documentation live in the `bidmc-ppg-and-respiration-dataset-1.0.0/` subdirectory.
+
 ```bash
-# Install dependencies
+cd bidmc-ppg-and-respiration-dataset-1.0.0
 pip install -r requirements.txt
 ```
 
@@ -273,12 +275,12 @@ python predict.py --interactive
 
 | Document | Description |
 |----------|-------------|
-| [ACADEMIC_REQUIREMENTS_ASSESSMENT.md](ACADEMIC_REQUIREMENTS_ASSESSMENT.md) | 18/18 academic requirements checklist |
-| [PPG_NOISE_DISCUSSION.md](PPG_NOISE_DISCUSSION.md) | PPG noise sources and mitigation |
-| [METHODS_TABLE.md](METHODS_TABLE.md) | Formal methods with mathematical formulas |
-| [VALIDATION_DISCUSSION.md](VALIDATION_DISCUSSION.md) | LOSO validation justification |
-| [RESULTS_WITH_CONFIDENCE_INTERVALS.md](RESULTS_WITH_CONFIDENCE_INTERVALS.md) | Results with 95% CIs |
-| [PROJECT_DELIVERABLES.md](PROJECT_DELIVERABLES.md) | Complete project deliverables list |
+| [ACADEMIC_REQUIREMENTS_ASSESSMENT.md](bidmc-ppg-and-respiration-dataset-1.0.0/ACADEMIC_REQUIREMENTS_ASSESSMENT.md) | 18/18 academic requirements checklist |
+| [PPG_NOISE_DISCUSSION.md](bidmc-ppg-and-respiration-dataset-1.0.0/PPG_NOISE_DISCUSSION.md) | PPG noise sources and mitigation |
+| [METHODS_TABLE.md](bidmc-ppg-and-respiration-dataset-1.0.0/METHODS_TABLE.md) | Formal methods with mathematical formulas |
+| [VALIDATION_DISCUSSION.md](bidmc-ppg-and-respiration-dataset-1.0.0/VALIDATION_DISCUSSION.md) | LOSO validation justification |
+| [RESULTS_WITH_CONFIDENCE_INTERVALS.md](bidmc-ppg-and-respiration-dataset-1.0.0/RESULTS_WITH_CONFIDENCE_INTERVALS.md) | Results with 95% CIs |
+| [PROJECT_DELIVERABLES.md](bidmc-ppg-and-respiration-dataset-1.0.0/PROJECT_DELIVERABLES.md) | Complete project deliverables list |
 
 ---
 
